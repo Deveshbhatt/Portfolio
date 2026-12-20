@@ -1,0 +1,173 @@
+{
+  "resume": { "url": "/Devesh-Kumar-Bhatt-Resume.pdf", "filename": "Devesh-Kumar-Bhatt-Resume.pdf" },
+  "profile": {
+    "name": "Devesh Kumar Bhatt",
+    "role": "Front-end developer and freelancer",
+    "location": "Haldwani, Uttarakhand, India",
+    "available": true,
+    "availabilityText": "Available for freelance projects",
+    "photo": ""
+  },
+  "hero": {
+    "intro": "I build fast, responsive websites and web apps in React, and take them from first idea to launch.",
+    "primaryLabel": "See my work",
+    "resumeLabel": "Download resume"
+  },
+  "about": {
+    "body": "I'm a front-end developer from Haldwani, in the foothills of the Kumaon Himalaya. I build websites, web applications and business products with React, JavaScript, HTML and CSS.\n\nMost of my work sits where design meets real use: role-based dashboards, sign-in screens, subscription workflows and interfaces driven by live data. I've delivered an education management platform, a travel booking site, a company website, a hotel management interface and an online store.",
+    "strengths": [
+      { "title": "One person, start to finish", "text": "UI design, React development and API integration are handled by the same developer, so nothing gets lost in a handover." },
+      { "title": "Code you can keep", "text": "Well-structured, maintainable components and layouts that hold up on every screen size." },
+      { "title": "Clear communication", "text": "Quick to respond, easy to work with and focused on meeting your deadline." }
+    ],
+    "educationTitle": "Bachelor of Computer Applications (BCA)",
+    "educationDetail": "MIET Kumaon, 2023 to 2026",
+    "softSkills": ["Problem solving", "Communication", "Teamwork", "Adaptability", "Quick learner"]
+  },
+  "sections": {
+    "projects": { "visible": true, "navLabel": "Work", "heading": "Selected work", "intro": "Education, travel, hospitality, retail and company websites. Open any project to see what I built." },
+    "services": { "visible": true, "navLabel": "Services", "heading": "What I can build for you", "intro": "" },
+    "about": { "visible": true, "navLabel": "About", "heading": "A developer from the foothills", "intro": "" },
+    "skills": { "visible": true, "navLabel": "Skills", "heading": "What I work with", "intro": "" },
+    "journey": { "visible": true, "navLabel": "Journey", "heading": "The climb so far", "intro": "From a first HTML page to full products, one stretch of road at a time." },
+    "certificates": { "visible": true, "navLabel": "Certificates", "heading": "Certificates", "intro": "" },
+    "contact": { "visible": true, "navLabel": "Contact", "heading": "Tell me what you want to build", "intro": "Share the idea, the deadline and anything you already have. I'll reply by email." }
+  },
+  "contact": {
+    "email": "deveshbhatt838@gmail.com",
+    "phone": "+91 63969 47861",
+    "whatsapp": "916396947861",
+    "links": [],
+    "footerText": "Designed and built in Haldwani, Uttarakhand."
+  },
+  "seo": {
+    "title": "Devesh Kumar Bhatt, front-end developer in Haldwani",
+    "description": "Devesh Kumar Bhatt builds fast, responsive websites, dashboards and web apps in React. Based in Haldwani, Uttarakhand and available for freelance projects."
+  },
+  "projects": [
+    {
+      "id": "academiax",
+      "title": "AcademiaX",
+      "category": "Education management platform",
+      "year": "",
+      "summary": "One shared system for a school's admins, staff, parents and students: attendance, notices, fees, homework and exams.",
+      "description": "AcademiaX brings the everyday running of a school or college into one place. Each role signs in to its own view, and institutions unlock modules through their subscription.",
+      "highlights": [
+        "Built responsive dashboards and role-based interfaces for admins, staff, parents and students.",
+        "Developed institution registration, sign-in screens and subscription-based module access.",
+        "Implemented fee management, staff management, the parent portal and the student portal.",
+        "Delivered attendance, notices, homework, ID card and reporting screens by integrating REST APIs."
+      ],
+      "tech": ["React.js", "JavaScript", "HTML5", "CSS3", "REST APIs"],
+      "coverImage": "/projects/academiax.webp",
+      "gallery": ["/projects/academiax-2.webp"],
+      "liveUrl": "https://academia-x-frontend.vercel.app/",
+      "repoUrl": "",
+      "accent": "#16243d",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "uk04-explore",
+      "title": "UK04 Explore",
+      "category": "Travel booking website",
+      "year": "",
+      "summary": "A travel site for Uttarakhand where visitors book cabs, daily routes, tour packages, yatras and hotels.",
+      "description": "UK04 Explore puts every way of travelling through Uttarakhand on one site. Visitors search daily routes, compare tour packages and yatras, browse partner hotels, or send an enquiry straight to WhatsApp.",
+      "highlights": [
+        "Route search with separate flows for daily services, private cabs, tour packages and hotels.",
+        "Tour and yatra packages with duration, pricing and one-tap WhatsApp enquiries.",
+        "An illustrated, animated opening that introduces each service."
+      ],
+      "tech": ["Next.js", "React.js", "Tailwind CSS", "Responsive UI"],
+      "coverImage": "/projects/uk04-explore.webp",
+      "gallery": ["/projects/uk04-explore-2.webp"],
+      "liveUrl": "https://www.uk04explore.com/",
+      "repoUrl": "",
+      "accent": "#1f4a3d",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "arcvyn",
+      "title": "ARCVYN Technologies",
+      "category": "Business website",
+      "year": "",
+      "summary": "The complete digital presence for a technology company, designed and developed from scratch.",
+      "description": "A company website for ARCVYN Technologies, covering design, development and API integration.",
+      "highlights": [
+        "Designed and developed the company's complete digital presence.",
+        "Built responsive, modern interfaces with reusable UI components and clean navigation."
+      ],
+      "tech": ["React.js", "Responsive UI", "API integration"],
+      "coverImage": "",
+      "gallery": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "accent": "#3b3f8f",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "livora",
+      "title": "Livora",
+      "category": "Hotel management interface",
+      "year": "",
+      "summary": "Screens and user flows that organise the daily work of running a hotel.",
+      "description": "Livora turns hotel workflows into clear digital screens, with a focus on usability and well-structured data.",
+      "highlights": [
+        "Developed responsive screens and user flows for digital hotel workflows.",
+        "Focused on usability, structured data and a UI that can grow."
+      ],
+      "tech": ["Responsive UI", "Structured data"],
+      "coverImage": "",
+      "gallery": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "accent": "#a8234a",
+      "featured": false,
+      "published": true
+    },
+    {
+      "id": "techbazaardd",
+      "title": "TechBazaardd",
+      "category": "Online store",
+      "year": "",
+      "summary": "A fully responsive e-commerce site with a product-first layout and simple navigation.",
+      "description": "An e-commerce website built with plain HTML, CSS and JavaScript, and a Git and GitHub workflow.",
+      "highlights": [
+        "Built a product-focused interface with intuitive navigation.",
+        "Made every layout responsive, from phone to desktop."
+      ],
+      "tech": ["HTML", "CSS", "JavaScript", "Git", "GitHub"],
+      "coverImage": "",
+      "gallery": [],
+      "liveUrl": "",
+      "repoUrl": "",
+      "accent": "#1c6470",
+      "featured": false,
+      "published": true
+    }
+  ],
+  "services": [
+    { "id": "s1", "title": "Custom React web apps", "description": "Interactive applications built from reusable React components.", "published": true },
+    { "id": "s2", "title": "Business and landing websites", "description": "Modern, fast sites that explain what you do and bring enquiries in.", "published": true },
+    { "id": "s3", "title": "Dashboards and admin panels", "description": "Role-based screens that turn your data into something people can act on.", "published": true },
+    { "id": "s4", "title": "E-commerce websites", "description": "Product catalogues and stores that work as well on a phone as on a desktop.", "published": true },
+    { "id": "s5", "title": "Responsive UI development", "description": "Layouts in Flexbox, CSS Grid or Bootstrap that fit every screen.", "published": true },
+    { "id": "s6", "title": "Reusable UI components", "description": "Clean, maintainable React components your team can keep building on.", "published": true }
+  ],
+  "skills": [
+    { "id": "k1", "title": "Front end", "skills": ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3", "React Hooks", "Bootstrap", "Responsive design", "Flexbox", "CSS Grid"], "published": true },
+    { "id": "k2", "title": "Specialities", "skills": ["Dashboards", "Role-based interfaces", "CRUD workflows", "REST API integration", "Reusable components"], "published": true },
+    { "id": "k3", "title": "Tools", "skills": ["Git", "GitHub", "VS Code", "Chrome DevTools", "NPM"], "published": true }
+  ],
+  "journey": [
+    { "id": "j1", "title": "Started a BCA at MIET Kumaon", "period": "2023", "place": "Haldwani", "description": "Began a Bachelor of Computer Applications and started building for the web alongside it.", "published": true },
+    { "id": "j2", "title": "First online store", "period": "", "place": "TechBazaardd", "description": "Built a responsive e-commerce site with HTML, CSS and JavaScript, using a Git and GitHub workflow.", "published": true },
+    { "id": "j3", "title": "Company and hotel projects", "period": "", "place": "ARCVYN Technologies, Livora", "description": "Designed and developed a company's complete website in React, and the screens and flows of a hotel management interface.", "published": true },
+    { "id": "j4", "title": "Bigger products", "period": "", "place": "AcademiaX, UK04 Explore", "description": "Delivered role-based dashboards for schools and colleges, and a booking site for travellers across Uttarakhand.", "published": true },
+    { "id": "j5", "title": "Graduated and freelancing", "period": "2026", "place": "Haldwani and remote", "description": "Completed the BCA and now takes on front-end projects for businesses.", "published": true }
+  ],
+  "certificates": []
+}

@@ -1,0 +1,41 @@
+# Render reads this file when you choose New > Blueprint.
+services:
+  - type: web
+    name: devesh-portfolio-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_DB
+        value: devesh_portfolio
+
+      # PUT YOUR VERCEL ADDRESS HERE, with no slash at the end.
+      # For more than one address, separate them with commas.
+      - key: FRONTEND_URL
+        value: https://your-site.vercel.app
+
+      # Created by Render.
+      - key: JWT_SECRET
+        generateValue: true
+
+      # Render asks for these when you create the service. Never write them in this file.
+      - key: MONGODB_URI
+        sync: false
+      - key: ADMIN_CODE
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
